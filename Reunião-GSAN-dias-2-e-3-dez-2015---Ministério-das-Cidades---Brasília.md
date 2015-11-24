@@ -1,7 +1,3 @@
-Prezados(as):
-
-A seguir as pautas de nossas reuniões dias 2 e 3 de dezembro.
-
 ### Pauta da reunião das empresas prestadoras de serviço de saneamento, que ocorrerá em 2 de dezembro de 2015 (quarta-feira), das 9h às 12h (somente para as companhias de saneamento).
 
 ##### Apresentação dos nomes dos dois responsáveis técnicos das empresas de saneamento que se candidatarão ao recebimento dos recursos do GSAN.
