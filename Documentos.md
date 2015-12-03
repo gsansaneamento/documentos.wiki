@@ -10,4 +10,4 @@
 
 [Termo de referência da CAERN - cobrança por resultado](link)
 
-[Critérios de Cobrança das Companhias](link)
+[Critérios de Cobrança-COSANPA](link)
