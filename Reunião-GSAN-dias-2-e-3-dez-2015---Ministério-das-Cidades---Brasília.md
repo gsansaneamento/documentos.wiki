@@ -1,3 +1,5 @@
+Para download da ata da reunião do Comitê GSAN, selecione [aqui](https://github.com/gsansaneamento/documentos/blob/master/Atas/20151203180000-Ata%20reuni%C3%A3o%20GSAN%20-%20Comit%C3%AA%20Gestor%20GSAN.pdf)
+
 ### Pauta da reunião das empresas prestadoras de serviço de saneamento, que ocorrerá em 2 de dezembro de 2015 (quarta-feira), das 9h às 12h (somente para as companhias de saneamento).
 
 ##### Apresentação dos nomes dos dois responsáveis técnicos das empresas de saneamento que se candidatarão ao recebimento dos recursos do GSAN.
